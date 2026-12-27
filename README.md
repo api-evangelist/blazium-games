@@ -64,5 +64,155 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Blazium Games is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://blazium.games/
+Blazium Games provides a first‑stage storefront platform offering in‑game bug reporting, crash analytics, player matchmaking, and multiplayer infrastructure. Their services enable developers to integrate real‑time crash diagnostics, asset management, and community moderation tools directly into games, improving stability and player experience. The platform also supports analytics dashboards and monetization features for game studios.
+
+**Areas:** Company · Gaming · Infrastructure · Analytics · Multiplayer
+
+## Blazium Games on APIs.io
+
+Everything profiled for Blazium Games is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/blazium-games/](https://apis.io/providers/blazium-games/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [Blazium Games Analytics API](https://apis.io/apis/blazium-games/blazium-games-analytics-api/) — Read a game's numbers. Use a developer sign-in, or a developer key with the `mcp:analytics.read` scope. Saving, changing or deleting a funnel needs…
+- [Blazium Games Asset library API](https://apis.io/apis/blazium-games/blazium-games-asset-library-api/) — A Godot and Blazium editor AssetLib repository. Set the repository URL in the editor to `https://api.blazium.online/api/v1/public/asset-library`. Every…
+- [Blazium Games Blog API](https://apis.io/apis/blazium-games/blazium-games-blog-api/) — Published posts from the Blazium Games blog.
+- [Blazium Games Builds API](https://apis.io/apis/blazium-games/blazium-games-builds-api/) — Build registration with a deploy key.
+- [Blazium Games Catalog API](https://apis.io/apis/blazium-games/blazium-games-catalog-api/) — Store listings, search, shelves, and press kits.
+- [Blazium Games Copyright API](https://apis.io/apis/blazium-games/blazium-games-copyright-api/) — DMCA notices about content on the store. Filing carries a non-refundable fee.
+- [Blazium Games Downloads API](https://apis.io/apis/blazium-games/blazium-games-downloads-api/) — Signed-out downloads of listings whose developer turned on anonymous downloads.
+- [Blazium Games Project sign-in API](https://apis.io/apis/blazium-games/blazium-games-project-sign-in-api/) — A project's own sign-in. Players authorize on blazium.games, then the project's platform exchanges the code here. These tokens cannot call MCP or spend…
+- [Blazium Games Runtime API](https://apis.io/apis/blazium-games/blazium-games-runtime-api/) — The Blazium web bridge's public manifest for a running game.
+- [Blazium Games Service API](https://apis.io/apis/blazium-games/blazium-games-service-api/) — Health and this document.
+- [Blazium Games Steam auth API](https://apis.io/apis/blazium-games/blazium-games-steam-auth-api/) — Steam auth verification for games imported from Steam with verification turned on. The game client trades a `GetAuthTicketForWebApi` ticket (made with the…
+- [Blazium Games Telemetry API](https://apis.io/apis/blazium-games/blazium-games-telemetry-api/) — Crash reports and events sent by games.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Blazium Games Agentic Access](https://apis.io/agentic-access/blazium-games/blazium-games-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AnalyticsAnswer](https://apis.io/schemas/blazium-games/blazium-games-analytics-answer/)
+- [AnalyticsCohortQuery](https://apis.io/schemas/blazium-games/blazium-games-analytics-cohort-query/)
+- [AnalyticsCohortTable](https://apis.io/schemas/blazium-games/blazium-games-analytics-cohort-table/)
+- [AnalyticsQuery](https://apis.io/schemas/blazium-games/blazium-games-analytics-query/)
+- [CrashReportInput](https://apis.io/schemas/blazium-games/blazium-games-crash-report-input/)
+- [GameComparison](https://apis.io/schemas/blazium-games/blazium-games-game-comparison/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Blazium Games Context](https://apis.io/jsonld/blazium-games/blazium-games-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Blazium Games API Rules](https://apis.io/rules/blazium-games/blazium-games-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Blazium Games Authentication](https://apis.io/security/blazium-games/blazium-games-authentication/)
+- [Blazium Games Domain Security](https://apis.io/security/blazium-games/blazium-games-domain-security/)
+- [Blazium Games Vulnerability Disclosure](https://apis.io/security/blazium-games/blazium-games-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Blazium Games Plans Pricing](https://apis.io/plans/blazium-games/blazium-games-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://blazium.games/)
+- [Documentation](https://docs.blazium.games/)
+- [API reference](https://blazium.games/llms.txt)
+- [Pricing](https://blazium.games/pricing)
+- [Support](https://blazium.games/support)
+- [Blog](https://blazium.games/blog)
+- [Security](https://github.com/blazium-games/support/security/policy)
+- [Terms of service](https://blazium.games/terms-of-service)
+- [Privacy policy](https://blazium.games/privacy-policy)
+- [Status](https://status.blazium.games)
+
+## API Evangelist rating
+
+**Kin Score 68.0** — exemplar · rubric 0.43.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 72.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 45.2 |
+| Developer ergonomics | 59.8 |
+| Access clarity | 59.1 |
+
+**Agent readiness 52.6** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | half (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 30.9** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/blazium-games/](https://apis.io/providers/blazium-games/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Blazium Games: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/blazium-games/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
